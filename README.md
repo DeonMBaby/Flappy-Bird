@@ -1,16 +1,88 @@
-# React + Vite
+# Flappy Bird 2.0
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple Flappy Bird-style game built with React and Vite. The game uses an HTML canvas for rendering, supports multiple difficulty levels, and works with both keyboard and mouse controls.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Three difficulty modes: `Easy`, `Medium`, and `Hard`
+- Canvas-based gameplay with moving pipes and score tracking
+- Responsive full-screen layout
+- Play with either `Space` or mouse click
+- Restart flow after game over
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite
+- JavaScript
+- CSS
+- HTML Canvas API
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+```bash
+npm install
+```
+
+### Run the project
+
+```bash
+npm run dev
+```
+
+Then open the local Vite URL shown in the terminal, usually:
+
+```text
+http://localhost:5173
+```
+
+## Available Scripts
+
+- `npm run dev` starts the development server
+- `npm run build` creates a production build
+- `npm run preview` previews the production build locally
+- `npm run lint` runs ESLint
+
+## How to Play
+
+1. Start the app.
+2. Choose a difficulty level.
+3. Press `Space` or click to start flying.
+4. Keep the bird between the pipes.
+5. Score points by passing through pipe gaps.
+6. If you hit a pipe, the ceiling, or the ground, the game ends.
+7. Click or press `Space` on the game over screen to restart and return to level selection.
+
+## Project Structure
+
+```text
+Flappy/
+|-- public/
+|-- src/
+|   |-- App.jsx
+|   |-- App.css
+|   |-- main.jsx
+|   `-- index.css
+|-- index.html
+|-- package.json
+`-- vite.config.js
+```
+
+## Future Improvements
+
+- Add sound effects and background music
+- Add pause and resume support
+- Store high scores
+- Improve bird and pipe artwork
+- Add touch-friendly mobile UI polish
+
+## License
+
+This project is for learning and personal use.
